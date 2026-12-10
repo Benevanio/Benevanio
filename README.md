@@ -15,7 +15,7 @@ Construo APIs, integrações corporativas e produtos full-stack — do backend e
 
 </div>
 
----
+> Este é o repositório especial de perfil do GitHub — o conteúdo deste README aparece na página de perfil de [@Benevanio](https://github.com/Benevanio).
 
 ## Sobre mim
 
@@ -34,19 +34,24 @@ Me preocupo com sistemas **confiáveis, observáveis e de fácil manutenção** 
 ## Experiência Profissional
 
 ### GeoDigitus — Engenheiro de Software (Backend · Desktop · Mobile) · abr/2026 – atual
+
 Plataforma de gestão de equipamentos para o setor de construção civil (backend + desktop + mobile). Principal contribuidor na API backend e no aplicativo mobile.
+
 - **Backend:** APIs REST em **Node.js + TypeScript** (Express, Knex/PostgreSQL, Redis) com **Clean Architecture, DDD e TDD**; autenticação segura (**OPAQUE / JWT**); migrações de banco versionadas.
 - **Desktop:** app em **React + Tauri** com armazenamento offline em **SQLite**, mapas (**MapLibre**), i18n e exportação de relatórios em PDF/Excel.
 - **Mobile:** app em **React Native + Expo** integrado aos serviços e às APIs da plataforma.
 - **Engenharia:** observabilidade com **Kibana/ELK**, **Docker**, **AWS**, Git/Gitea com Conventional Commits e gates de cobertura de testes.
 
 ### SysMap Solutions — Engenheiro de Software · jun/2023 – mar/2026 · *clientes: Natura & Avon*
+
 Desenvolvimento de integrações, desenvolvimento backend e sustentação de aplicações, em três frentes:
+
 - **MuleSoft / Integrações Corporativas:** desenvolvimento e sustentação de fluxos **Mule 4** com **DataWeave** e **API-Led Connectivity**; comunicação entre sistemas via APIs e mensageria com **ActiveMQ**; monitoramento e troubleshooting com **Kibana/ELK**; gestão de incidentes e solicitações via **ServiceNow**. Ambiente com **25+ integrações em produção** e **100+ sistemas conectados** *(resultados de equipe/plataforma)*.
 - **GPP – Global People Platform (Natura):** desenvolvimento da plataforma de gestão cadastral de consultoras com **React, Node.js** e **Jenkins** (CI/CD).
 - **Equipes GSP/GCP:** desenvolvimento, manutenção e sustentação de aplicações corporativas em **Java 6, 7 e 8**.
 
 ### Open Source — Cla Code Community (Cofundador)
+
 Desenvolvo o **[Candidate](https://github.com/Cla-Code-Community/candidate)**, uma plataforma de vagas tech (Node.js, React, Go, PostgreSQL).
 
 ---
@@ -149,3 +154,9 @@ Desenvolvo o **[Candidate](https://github.com/Cla-Code-Community/candidate)**, u
 *Aberto a oportunidades em Backend, Integrações e Full Stack Engineering.*
 
 </div>
+
+---
+
+## Licença
+
+Veja o arquivo [`LICENSE`](LICENSE) deste repositório.
